@@ -94,10 +94,36 @@ The raw files are loaded unchanged into all-text tables, profiled, and then conv
 ## Repository structure
 
 ```
-sql/            numbered pipeline scripts, run in order (01 to 04)
-sql/analysis/   one script per business question (q01 to q11)
-data/           instructions for the dataset (the files themselves are not committed)
-docs/           decision log and full findings
+czech-bank-analysis/
+│
+├── data/
+│   └── README.md
+│
+├── docs/
+│   ├── decision-log.md
+│   └── findings.md
+│
+├── sql/
+│   ├── analysis/
+│   │   ├── q01_size_and_growth.sql
+│   │   ├── q02_money_flow_by_year.sql
+│   │   ├── q03_transaction_mix.sql
+│   │   ├── q04_regions_and_districts.sql
+│   │   ├── q05_loan_portfolio.sql
+│   │   ├── q06_loan_outcome_by_size_and_term.sql
+│   │   ├── q07_loan_outcome_by_client_and_district.sql
+│   │   ├── q08_cards.sql
+│   │   ├── q09_account_segments.sql
+│   │   ├── q10_overdrafts_and_loan_trouble.sql
+│   │   └── q11_loan_screening_rules.sql
+│   │
+│   ├── 01_load_raw.sql
+│   ├── 02_profile_raw.sql
+│   ├── 03_build_staging.sql
+│   └── 04_profile_staging.sql
+│
+├── .gitignore
+└── README.md
 ```
 
 ## How to reproduce
@@ -116,4 +142,4 @@ docs/           decision log and full findings
 
 ## Author
 
-Michael Onojah ([@HonourJAH](https://github.com/HonourJAH))
+Friday Onojah. GitHub: [HonourJAH](https://github.com/HonourJAH). LinkedIn: [linkedin.com/in/friday-onojah-9a5698219](https://www.linkedin.com/in/friday-onojah-9a5698219).
